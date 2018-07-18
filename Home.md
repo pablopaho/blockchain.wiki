@@ -14,4 +14,6 @@
     `"test": "mocha" `
 
   `}`
-11. Create "deploy.js"
+11. Execute test "npm run test "
+12. Create "deploy.js"
+13. Install "npm install --save truffle-hdwallet-provider"
